@@ -3,7 +3,25 @@
 `index.html` 하나와 `assets/` 폴더로 된 정적 페이지다. 외부 CDN·폰트·스크립트 의존이 없어
 GitHub Pages, Netlify, Cloudflare Pages 어디에 올려도 그대로 동작한다.
 
-## 올리기 전에 바꿀 것 (2곳)
+## 공개 주소 (2026-12-06 배포)
+
+- 사이트: <https://winoart.github.io/dal-and-paper/>
+- 저장소: <https://github.com/winoart/dal-and-paper> (public, `main` 브랜치 / root)
+- canonical·og:url·og:image 는 이 주소로 이미 반영되어 있다.
+
+## 아직 남은 것 (1곳): Gumroad 상품 주소
+
+상품 페이지가 아직 없어 버튼 3곳이 `#launch-soon`(히어로의 "Launching on Gumroad shortly"
+안내)으로 걸려 있다. 상품이 열리면 `href="#launch-soon"` 세 곳을 실제 상품 URL로 바꾸고 버튼 문구를
+"Get the set · $7" / "Get the set on Gumroad"로 되돌린다. JSON-LD `offers`도 `PreOrder` → `InStock`,
+`url` → 상품 주소로 바꾼다.
+
+```
+grep -n "launch-soon\|PreOrder" index.html
+```
+
+<details>
+<summary>처음 배포할 때 쓴 메모 (반영 완료)</summary>
 
 1. **Gumroad 상품 주소** — `index.html` 안에서 `https://dalpaper.gumroad.com/l/quiet-korea` 를
    실제 상품 URL로 바꾼다. 세 곳에 있다.
@@ -19,6 +37,8 @@ GitHub Pages, Netlify, Cloudflare Pages 어디에 올려도 그대로 동작한�
    ```
    grep -n "dalpaper.github.io" index.html
    ```
+
+</details>
 
 ## GitHub Pages로 공개
 
