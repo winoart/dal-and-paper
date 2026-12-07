@@ -9,16 +9,24 @@ GitHub Pages, Netlify, Cloudflare Pages 어디에 올려도 그대로 동작한�
 - 저장소: <https://github.com/winoart/dal-and-paper> (public, `main` 브랜치 / root)
 - canonical·og:url·og:image 는 이 주소로 이미 반영되어 있다.
 
-## 아직 남은 것 (1곳): Gumroad 상품 주소
+## 출시 반영 (2026-12-07)
 
-상품 페이지가 아직 없어 버튼 3곳이 `#launch-soon`(히어로의 "Launching on Gumroad shortly"
-안내)으로 걸려 있다. 상품이 열리면 `href="#launch-soon"` 세 곳을 실제 상품 URL로 바꾸고 버튼 문구를
-"Get the set · $7" / "Get the set on Gumroad"로 되돌린다. JSON-LD `offers`도 `PreOrder` → `InStock`,
-`url` → 상품 주소로 바꾼다.
+Gumroad 상품이 공개되어(`https://dalpaper.gumroad.com/l/quiet-korea`) 버튼 3곳을 실제 판매
+URL로 바꾸고 JSON-LD를 `InStock`으로 갱신했다. 런칭 할인가 $5(코드 `QUIET5`)가 자동 적용되도록
+모든 구매 링크에 `?code=QUIET5`를 붙였다 — 검로드 체크아웃 화면에는 코드 입력칸이 없어서,
+링크에 실어야 $5가 적용된다.
 
 ```
-grep -n "launch-soon\|PreOrder" index.html
+grep -n "dalpaper.gumroad.com" index.html
 ```
+
+- 상단 내비게이션 버튼 → `Get the set · $5`
+- 히어로 CTA → `Get the set on Gumroad`, 가격 표시 $5 / 정가 $7
+- 하단 배너 CTA → `Get the set on Gumroad · $5`
+- JSON-LD `offers` → `price 5.00`, `availability InStock`, `url` 상품 주소
+
+> 할인 코드 `QUIET5`는 검로드에서 종료일 없이 Live 상태다. 정가 $7로 돌아갈 때는 버튼의
+> `?code=QUIET5`를 떼고 금액 표기를 $7로 되돌린다.
 
 <details>
 <summary>처음 배포할 때 쓴 메모 (반영 완료)</summary>
