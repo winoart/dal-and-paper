@@ -20,14 +20,15 @@ Vol.02 〈Four Seasons of Korea〉($9, 런칭 $7 코드 `SEASONS5`)와 Vol.01+02
   각 행 전체가 검로드 링크이고, 아래에 무료 샘플($0+) 링크 한 줄.
 - **`#vol02` 신설** — 사계절 4점 배너(`assets/vol02-seasons.jpg`), 6종 목록, "같은 벽" 목업
   (`assets/vol02-gallery.jpg`), $7/$9 구매 박스(24 December까지 런칭가).
-- **`#bundle` 신설** — `assets/bundle-cover.jpg` + $12("$16 대비 $4 절약, 코드 불필요") CTA.
+- **`#bundle` 신설** — 12점을 한 장에 담은 `assets/bundle-grid.jpg`(번들 썸네일 재사용) + $12
+  ("$16 대비 $4 절약, 코드 불필요") CTA.
 - **하단 밴드** — Vol.01 단품 $5 CTA를 번들 $12 + 무료 샘플 링크로 교체.
 - **FAQ** — "What's the difference between Vol.01 and Vol.02?", "Should I get the bundle?",
   "Can I try before I buy?" 3건 추가, "What exactly do I get?"는 권별 기준으로 수정.
 - **JSON-LD/메타** — title·description·og를 Vol.01 & Vol.02로 갱신, Product 하나에 Offer 3건
   (`5.00` Vol.01 / `7.00` Vol.02 / `12.00` 번들).
 - 추가 애셋 4개(합 490KB): `vol02-interior.jpg` 1400×933, `vol02-seasons.jpg` 1800×750,
-  `vol02-gallery.jpg` 1400×1050, `bundle-cover.jpg` 1280×720.
+  `vol02-gallery.jpg` 1400×1050, `bundle-grid.jpg` 1100×1100.
 
 ```
 grep -n "dalpaper.gumroad.com" index.html
