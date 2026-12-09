@@ -9,6 +9,46 @@ GitHub Pages, Netlify, Cloudflare Pages 어디에 올려도 그대로 동작한�
 - 저장소: <https://github.com/winoart/dal-and-paper> (public, `main` 브랜치 / root)
 - canonical·og:url·og:image 는 이 주소로 이미 반영되어 있다.
 
+## 2호(Vol.02)·번들 반영 (2026-12-10)
+
+Vol.02 〈Four Seasons of Korea〉($9, 런칭 $7 코드 `SEASONS5`)와 Vol.01+02 번들($12), 무료 4K 샘플
+($0+)을 한 페이지에 올리면서 사이트를 "두 권 체제"로 정리했다.
+
+- **히어로** — 문구를 두 권 소개로 바꾸고 히어로 이미지를 Vol.02 봄 벚꽃 목업
+  (`assets/vol02-interior.jpg`)으로 교체. 가격은 `from $5`, 아래에 `Vol.01 $5 · Vol.02 $7 · both $12`.
+- **`#shop` 신설** — 세 상품을 한 줄씩 비교하는 가격 목록. Vol.01 `$5($7)`·Vol.02 `$7($9)`·번들 `$12`,
+  각 행 전체가 검로드 링크이고, 아래에 무료 샘플($0+) 링크 한 줄.
+- **`#vol02` 신설** — 사계절 4점 배너(`assets/vol02-seasons.jpg`), 6종 목록, "같은 벽" 목업
+  (`assets/vol02-gallery.jpg`), $7/$9 구매 박스(24 December까지 런칭가).
+- **`#bundle` 신설** — `assets/bundle-cover.jpg` + $12("$16 대비 $4 절약, 코드 불필요") CTA.
+- **하단 밴드** — Vol.01 단품 $5 CTA를 번들 $12 + 무료 샘플 링크로 교체.
+- **FAQ** — "What's the difference between Vol.01 and Vol.02?", "Should I get the bundle?",
+  "Can I try before I buy?" 3건 추가, "What exactly do I get?"는 권별 기준으로 수정.
+- **JSON-LD/메타** — title·description·og를 Vol.01 & Vol.02로 갱신, Product 하나에 Offer 3건
+  (`5.00` Vol.01 / `7.00` Vol.02 / `12.00` 번들).
+- 추가 애셋 4개(합 490KB): `vol02-interior.jpg` 1400×933, `vol02-seasons.jpg` 1800×750,
+  `vol02-gallery.jpg` 1400×1050, `bundle-cover.jpg` 1280×720.
+
+```
+grep -n "dalpaper.gumroad.com" index.html
+```
+
+| 상품 | 링크 | 표기 |
+|---|---|---|
+| Vol.01 | `/l/quiet-korea?code=QUIET5` | $5 (정가 $7) |
+| Vol.02 | `/l/quiet-korea-vol02?code=SEASONS5` | $7 (정가 $9, 2026-12-24까지) |
+| 번들 | `/l/quiet-korea-bundle` | $12 |
+| 무료 샘플 | `/l/quiet-korea-free` | $0+ |
+
+> `SEASONS5`가 끝나면(2026-12-24 08:08) Vol.02 링크에서 `?code=SEASONS5`를 떼고 `$7` 표기를 `$9`로,
+> JSON-LD 두 번째 Offer의 `price`를 `9.00`으로 바꾼다. 번들 $12는 그대로 둔다.
+
+### 확인한 것 (2026-12-10)
+
+- 네 상품 URL 모두 HTTP 200, 상품 페이지 표기 가격 $5/$9/$12/$0+ 일치.
+- 태그 짝·CSS 중괄호 균형, 내부 앵커(`#shop` `#vol02` `#bundle` `#pieces` `#print` `#faq`) 전부 존재.
+- 본명·매장명·연락처·주소 등 개인 정체성 문구 없음(금지어 검색).
+
 ## 출시 반영 (2026-12-07)
 
 Gumroad 상품이 공개되어(`https://dalpaper.gumroad.com/l/quiet-korea`) 버튼 3곳을 실제 판매

@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiet Korea — Korean Minimalist Wall Art, Set of 6 | DAL &amp; PAPER</title>
-<meta name="description" content="Six quiet studies of Korean form — moon jar, hanok eave, mountain mist, najeon, baekja and pine — as printable wall art (A3, A4, US Letter) and 4K wallpapers for desktop and phone. Instant download, launch price $5 with code QUIET5.">
+<title>Quiet Korea — Korean Minimalist Wall Art, Vol.01 &amp; Vol.02 | DAL &amp; PAPER</title>
+<meta name="description" content="Two quiet collections of Korean minimalism — six studies of Korean form and four seasons of the Korean year — as printable wall art (A3, A4, US Letter) and 4K wallpapers. Vol.01 $5, Vol.02 $7, both $12.">
 <!-- Deployed on GitHub Pages: https://winoart.github.io/dal-and-paper/ -->
 <link rel="canonical" href="https://winoart.github.io/dal-and-paper/">
 <meta name="theme-color" content="#F1E9DB">
 
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="DAL &amp; PAPER">
-<meta property="og:title" content="Quiet Korea — Korean Minimalist Wall Art, Set of 6">
-<meta property="og:description" content="Printable art + 4K wallpapers. Six quiet studies of Korean form, in one download.">
+<meta property="og:title" content="Quiet Korea — Korean Minimalist Wall Art, Vol.01 &amp; Vol.02">
+<meta property="og:description" content="Twelve quiet pieces of Korean minimalism as printable art and 4K wallpapers. Vol.01, Vol.02, or both for $12.">
 <meta property="og:image" content="https://winoart.github.io/dal-and-paper/assets/grid.jpg">
 <meta property="og:url" content="https://winoart.github.io/dal-and-paper/">
 <meta name="twitter:card" content="summary_large_image">
@@ -62,10 +62,11 @@
     font-family:var(--serif);font-size:17px;letter-spacing:.3em;
     text-decoration:none;text-transform:uppercase
   }
-  .nav-links{display:flex;gap:28px;align-items:center;font-size:14px}
+  .nav-links{display:flex;gap:24px;align-items:center;font-size:14px}
   .nav-links a{text-decoration:none;color:var(--muted)}
   .nav-links a:hover{color:var(--ink)}
   @media (max-width:720px){ .nav-links a:not(.btn){display:none} }
+  @media (max-width:1000px){ .nav-links{gap:18px} .nav-links a{font-size:13px} }
 
   .btn{
     display:inline-flex;align-items:center;gap:10px;
@@ -87,7 +88,7 @@
     font-size:clamp(38px,5vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-.01em
   }
   .hero p.lead{font-size:18px;color:#4A443C;margin:0 0 26px;max-width:38ch}
-  .price{display:flex;align-items:baseline;gap:14px;margin:0 0 26px}
+  .price{display:flex;align-items:baseline;gap:14px;margin:0 0 26px;flex-wrap:wrap}
   .price .now{font-family:var(--serif);font-size:30px}
   .price .was{color:var(--muted);text-decoration:line-through;font-size:16px}
   .price .note{font-size:13px;color:var(--muted);letter-spacing:.06em}
@@ -114,7 +115,55 @@
   section{padding:84px 0}
   section + section{border-top:1px solid var(--line)}
   h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.2vw,36px);margin:0 0 14px;line-height:1.2}
+  h3.sub{font-family:var(--serif);font-weight:400;font-size:24px;margin:0 0 12px;line-height:1.25}
   .lede{color:#4A443C;max-width:60ch;margin:0 0 40px}
+
+  /* shop list */
+  .shop-list{border-top:1px solid var(--line)}
+  .shop-row{
+    display:grid;grid-template-columns:1fr auto 168px;gap:6px 28px;align-items:center;
+    padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none
+  }
+  .shop-name b{
+    display:block;font-family:var(--serif);font-weight:400;font-size:22px;
+    margin:0 0 6px;transition:color .2s
+  }
+  .shop-row:hover .shop-name b{color:var(--accent)}
+  .shop-name .desc{display:block;color:var(--muted);font-size:14.5px;max-width:58ch}
+  .shop-price{text-align:right;font-family:var(--serif);font-size:22px;white-space:nowrap}
+  .shop-price s{color:var(--muted);font-size:15px;margin-left:8px}
+  .shop-price em{
+    display:block;font-family:var(--sans);font-style:normal;font-size:11px;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:4px
+  }
+  .shop-cta{justify-self:end;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+  @media (max-width:720px){
+    .shop-row{grid-template-columns:1fr auto;gap:6px 16px;padding:22px 0}
+    .shop-name{grid-column:1 / -1}
+    .shop-price{text-align:left;font-size:20px}
+    .shop-cta{align-self:end}
+  }
+  .shop-free{margin:26px 0 0;font-size:14.5px;color:var(--muted)}
+  .shop-free a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px}
+
+  /* banner figure */
+  .banner{margin:0 0 8px}
+  .banner figcaption{margin-top:14px;font-size:13px;color:var(--muted);letter-spacing:.04em}
+
+  /* pieces list */
+  .pieces-list{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:8px 0 0;padding:0;list-style:none}
+  .pieces-list li{padding:14px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+  .pieces-list b{font-family:var(--serif);font-weight:400;font-size:17px;color:var(--ink);margin-right:10px}
+  @media (max-width:720px){ .pieces-list{grid-template-columns:1fr} }
+
+  /* buy box */
+  .buy{
+    margin-top:44px;padding:26px 28px;background:var(--paper-2);border:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between
+  }
+  .buy .price{margin:0}
+  .buy-note{font-size:13.5px;color:var(--muted);margin:6px 0 0;max-width:60ch}
+  .buy .btn{flex:none}
 
   /* included */
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line)}
@@ -168,6 +217,9 @@
   .band p{color:#C9C6B5;margin:0 auto 30px;max-width:46ch}
   .band .btn{background:#F3ECDE;color:var(--pine);border-color:#F3ECDE}
   .band .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .band .sub{margin:20px 0 0;font-size:13.5px}
+  .band .sub a{color:#C9C6B5;text-decoration:none;border-bottom:1px solid #5C6A5F;padding-bottom:1px}
+  .band .sub a:hover{color:#F3ECDE}
 
   footer{padding:46px 0 60px;font-size:13px;color:var(--muted)}
   .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
@@ -181,12 +233,13 @@
   <div class="wrap nav">
     <a class="wordmark" href="#top">DAL &amp; PAPER</a>
     <nav class="nav-links">
-      <a href="#included">What's inside</a>
-      <a href="#pieces">The six</a>
+      <a href="#vol02">Vol.02</a>
+      <a href="#pieces">Vol.01</a>
+      <a href="#bundle">Bundle</a>
       <a href="#print">Printing</a>
       <a href="#faq">FAQ</a>
-      <!-- GUMROAD: live since 2026-12-07. Every buy link carries ?code=QUIET5 so the $5 launch price applies at checkout (same for the two buttons below). -->
-      <a class="btn btn--small" href="https://dalpaper.gumroad.com/l/quiet-korea?code=QUIET5">Get the set · $5</a>
+      <!-- GUMROAD: live. Vol.01 links carry ?code=QUIET5 ($5), Vol.02 links carry ?code=SEASONS5 ($7 through 2026-12-24). -->
+      <a class="btn btn--small" href="#shop">Shop · from $5</a>
     </nav>
   </div>
 </header>
@@ -197,19 +250,18 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">Quiet Korea · Set of 06</p>
+        <p class="eyebrow">Quiet Korea · Two volumes</p>
         <h1>Korean minimalism<br>for the modern wall</h1>
-        <p class="lead">Six quiet studies of Korean form — a moon jar, the curve of a hanok eave, a ridge of mist, mother-of-pearl geometry, a plum branch, a pine against the full moon.</p>
+        <p class="lead">Twelve quiet studies of Korean form and the Korean year — a moon jar, a hanok eave, cherry blossom over a stone wall, snow on a pine — as printable art and 4K wallpapers.</p>
         <div class="price">
-          <span class="now">$5</span>
-          <span class="was">$7</span>
-          <span class="note">launch price · code QUIET5</span>
+          <span class="now">from $5</span>
+          <span class="note">Vol.01 $5 · Vol.02 $7 · both $12</span>
         </div>
         <div class="cta-row">
-          <a class="btn" href="https://dalpaper.gumroad.com/l/quiet-korea?code=QUIET5">Get the set on Gumroad</a>
+          <a class="btn" href="#shop">Shop the sets</a>
           <a class="btn btn--ghost" href="#pieces">See the six</a>
         </div>
-        <p class="launch-note" id="launch-offer">Launch offer — $5 with code QUIET5, already applied when you press buy. Regular price $7, instant download.</p>
+        <p class="launch-note">New — Vol.02, Four Seasons of Korea. Launch price $7 with code SEASONS5, applied when you press buy. $9 after 24 December.</p>
         <div class="meta">
           <span><i class="dot"></i>A3 · A4 · US Letter</span>
           <span><i class="dot"></i>4K desktop + phone wallpapers</span>
@@ -217,17 +269,100 @@
         </div>
       </div>
       <div class="hero-img">
-        <img src="assets/interior.jpg" alt="A framed print of a Korean moon jar on a warm plaster wall above a low oak console" width="1400" height="933">
+        <img src="assets/vol02-interior.jpg" alt="A framed print of cherry blossom over a stone wall above a low oak console in a plaster room" width="1400" height="933">
       </div>
     </div>
   </div>
+
+  <!-- SHOP -->
+  <section id="shop">
+    <div class="wrap">
+      <p class="eyebrow">In the shop</p>
+      <h2>Two volumes, or both</h2>
+      <p class="lede">Each set arrives as one ZIP: high-resolution JPGs, print-ready PDFs in A3, A4 and US Letter, and 4K wallpapers for desktop and phone. No account, no subscription — buy once, keep it.</p>
+      <div class="shop-list">
+        <a class="shop-row" href="https://dalpaper.gumroad.com/l/quiet-korea?code=QUIET5">
+          <span class="shop-name">
+            <b>Vol.01 — Set of 06</b>
+            <span class="desc">Studies of Korean form: moon jar, hanok eave, mountain mist, najeon geometry, baekja plum, pine and moon.</span>
+          </span>
+          <span class="shop-price">$5<s>$7</s><em>launch · QUIET5</em></span>
+          <span class="shop-cta">Get Vol.01 →</span>
+        </a>
+        <a class="shop-row" href="https://dalpaper.gumroad.com/l/quiet-korea-vol02?code=SEASONS5">
+          <span class="shop-name">
+            <b>Vol.02 — Four Seasons of Korea</b>
+            <span class="desc">The Korean year: spring blossom, summer bamboo, autumn maple, winter pine, spring rain, autumn moon.</span>
+          </span>
+          <span class="shop-price">$7<s>$9</s><em>launch · SEASONS5</em></span>
+          <span class="shop-cta">Get Vol.02 →</span>
+        </a>
+        <a class="shop-row" href="https://dalpaper.gumroad.com/l/quiet-korea-bundle">
+          <span class="shop-name">
+            <b>Vol.01 + Vol.02 — Bundle</b>
+            <span class="desc">Twelve pieces, two ZIPs, the same palette — $4 less than buying the sets apart.</span>
+          </span>
+          <span class="shop-price">$12<em>save $4</em></span>
+          <span class="shop-cta">Get the bundle →</span>
+        </a>
+      </div>
+      <p class="shop-free">Not ready to buy? <a href="https://dalpaper.gumroad.com/l/quiet-korea-free">Take two pieces free — 4K wallpapers for desktop and phone, $0+</a>.</p>
+    </div>
+  </section>
+
+  <!-- VOL 02 -->
+  <section id="vol02">
+    <div class="wrap">
+      <p class="eyebrow">New · Vol.02</p>
+      <h2>Four Seasons of Korea</h2>
+      <p class="lede">The second set follows the Korean year — blossom over a stone wall in spring, bamboo standing in morning mist, red maple at a temple eave, snow on a pine and a hanok roof. Two still moments sit between the seasons: rain on a lotus pond, and silver grass under the full moon.</p>
+
+      <figure class="banner">
+        <img src="assets/vol02-seasons.jpg" alt="Four prints in a row: spring blossom over a stone wall, summer bamboo in mist, autumn maple at a temple eave, winter pine in snow" width="1800" height="750" loading="lazy">
+        <figcaption>The four seasons — Spring Blossom · Summer Bamboo · Autumn Maple · Winter Pine</figcaption>
+      </figure>
+
+      <ul class="pieces-list">
+        <li><b>Spring Blossom</b>cherry over a stone wall, a few petals falling</li>
+        <li><b>Summer Bamboo</b>a grove standing in morning mist</li>
+        <li><b>Autumn Maple</b>a temple eave, red leaves, worn stone steps</li>
+        <li><b>Winter Pine</b>snow on a red pine and a hanok roof</li>
+        <li><b>Spring Rain</b>lotus leaves and rain rings on a still pond</li>
+        <li><b>Autumn Moon</b>silver grass under a full moon</li>
+      </ul>
+
+      <div class="split" style="margin-top:56px">
+        <div>
+          <img src="assets/vol02-gallery.jpg" alt="Three of the Vol.02 prints framed — bamboo in mist, autumn maple, winter pine — hung in a row above a wooden bench" width="1400" height="1050" loading="lazy">
+        </div>
+        <div>
+          <p class="eyebrow">On the same wall</p>
+          <h3 class="sub">Made to sit with Vol.01</h3>
+          <p>Same hanji off-white, same ink and persimmon, same 12 mm paper margin and the same print sizes. Vol.01 is six studies of Korean objects; Vol.02 is the year they sit in. Hang them together, or one at a time.</p>
+          <a class="btn btn--ghost btn--small" href="#bundle">See the bundle</a>
+        </div>
+      </div>
+
+      <div class="buy">
+        <div>
+          <div class="price">
+            <span class="now">$7</span>
+            <span class="was">$9</span>
+            <span class="note">launch price · code SEASONS5</span>
+          </div>
+          <p class="buy-note">$7 until 24 December 2026, then $9. One ZIP, 39 files, 23.6 MB — instant download.</p>
+        </div>
+        <a class="btn" href="https://dalpaper.gumroad.com/l/quiet-korea-vol02?code=SEASONS5">Get Vol.02 on Gumroad</a>
+      </div>
+    </div>
+  </section>
 
   <!-- INCLUDED -->
   <section id="included">
     <div class="wrap">
       <p class="eyebrow">In the download</p>
       <h2>One file, everything you need</h2>
-      <p class="lede">Buy once, keep it. Nothing ships, nothing runs out — print a piece tonight, or set it as your wallpaper before the kettle boils.</p>
+      <p class="lede">Buy once, keep it. Each volume arrives the same way — one ZIP with nothing to install. Print a piece tonight, or set it as your wallpaper before the kettle boils.</p>
       <div class="cards">
         <div class="card">
           <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
@@ -263,12 +398,12 @@
     </div>
   </section>
 
-  <!-- PIECES -->
+  <!-- PIECES (Vol.01) -->
   <section id="pieces">
     <div class="wrap">
-      <p class="eyebrow">The six</p>
+      <p class="eyebrow">Vol.01 · the six</p>
       <h2>A set drawn to sit together</h2>
-      <p class="lede">Six studies in the same hanji off-white, ink, celadon and persimmon — quiet enough to live with for years, strong enough to hold a wall on their own.</p>
+      <p class="lede">Six studies in the same hanji off-white, ink, celadon and persimmon — quiet enough to live with for years, strong enough to hold a wall on their own. Vol.02 follows the year in the same palette, so the two sets hang as one.</p>
       <div class="gallery">
         <figure>
           <img src="assets/art-01.jpg" alt="Moon Jar — a pale Korean moon jar on a thin celadon line" width="900" height="1200" loading="lazy">
@@ -319,11 +454,32 @@
       <div>
         <p class="eyebrow">On a screen</p>
         <h2>And on your screen</h2>
-        <p>The same six pieces are drawn again for a 16:9 desktop and a 9:19.5 phone, so the art does not have to stop at the frame.</p>
+        <p>The same pieces are drawn again for a 16:9 desktop and a 9:19.5 phone, so the art does not have to stop at the frame.</p>
         <p>No cropping, no stretched edges — each wallpaper is composed for its shape.</p>
       </div>
       <div>
         <img src="assets/devices.jpg" alt="A desktop monitor and a phone showing Korean minimalist wallpapers" width="1400" height="845" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- BUNDLE -->
+  <section id="bundle">
+    <div class="wrap split">
+      <div>
+        <img src="assets/bundle-cover.jpg" alt="Four framed Quiet Korea prints — moon jar, spring blossom, pine and moon, winter pine — overlapping on a paper field" width="1280" height="720" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Bundle</p>
+        <h2>Both volumes, one wall</h2>
+        <p>Twelve pieces in the same hanji and ink palette — the objects of Vol.01 and the year of Vol.02. Two ZIPs, two licences, one price.</p>
+        <div class="price">
+          <span class="now">$12</span>
+          <span class="was">$16</span>
+          <span class="note">save $4 · no code needed</span>
+        </div>
+        <p><a class="btn" href="https://dalpaper.gumroad.com/l/quiet-korea-bundle">Get both volumes · $12</a></p>
+        <p class="buy-note">Not sure yet? Start with <a href="https://dalpaper.gumroad.com/l/quiet-korea-free">two pieces, free</a> — 4K wallpapers for desktop and phone.</p>
       </div>
     </div>
   </section>
@@ -360,7 +516,15 @@
 
       <details open>
         <summary>What exactly do I get?</summary>
-        <p>A single ZIP file: 6 artworks as high-resolution JPGs, 18 print-ready PDFs (6 artworks × A3, A4 and US Letter), 6 desktop wallpapers, 6 phone wallpapers, a Print Guide and the licence.</p>
+        <p>Per volume, one ZIP: 6 artworks as high-resolution JPGs, 18 print-ready PDFs (6 artworks × A3, A4 and US Letter), 6 desktop wallpapers, 6 phone wallpapers, a Print Guide and the licence. Buy both volumes and you get two ZIPs, twelve pieces in all.</p>
+      </details>
+      <details>
+        <summary>What's the difference between Vol.01 and Vol.02?</summary>
+        <p>Vol.01 is six studies of Korean objects — a moon jar, a hanok eave, ink landscape, mother-of-pearl geometry, white porcelain plum, a pine under the full moon. Vol.02 follows the year instead: blossom, bamboo, maple, snow, rain and moon. Same paper field, same palette, same sizes, so they hang together.</p>
+      </details>
+      <details>
+        <summary>Should I get the bundle?</summary>
+        <p>If you want both sets, yes. The bundle is $12 for twelve pieces; bought apart they are $5 and $7 during launch, $7 and $9 after. It needs no discount code.</p>
       </details>
       <details>
         <summary>Is a frame included?</summary>
@@ -383,8 +547,12 @@
         <p>Because it's an instant download, all sales are final. If a file is damaged or won't open, message me through your receipt and I'll send a replacement.</p>
       </details>
       <details>
+        <summary>Can I try before I buy?</summary>
+        <p>Yes. The free sample has two pieces — Moon Jar and Mountain Mist — as true 4K wallpapers for desktop and phone, at $0+. Enter your email once and the files are yours.</p>
+      </details>
+      <details>
         <summary>Where do the pieces come from?</summary>
-        <p>They are new works made for this set: Korean forms — a moon jar, a hanok eave, mountain ridges, najeon inlay, white porcelain, a red pine — redrawn as flat, modern compositions on a hanji paper field.</p>
+        <p>They are new works made for these sets: Korean forms — a moon jar, a hanok eave, mountain ridges, najeon inlay, white porcelain, a red pine — and the Korean year, redrawn as flat, modern compositions on a hanji paper field.</p>
       </details>
     </div>
   </section>
@@ -392,9 +560,10 @@
   <!-- CTA -->
   <div class="band">
     <div class="wrap">
-      <h2>Six pieces. One download.</h2>
-      <p>Print them, frame them, set them as your wallpaper. $5 with code QUIET5 at launch — yours to keep.</p>
-      <a class="btn" href="https://dalpaper.gumroad.com/l/quiet-korea?code=QUIET5">Get the set on Gumroad · $5</a>
+      <h2>Twelve pieces. Two downloads.</h2>
+      <p>The whole Quiet Korea wall for $12 — or begin with two pieces, free.</p>
+      <a class="btn" href="https://dalpaper.gumroad.com/l/quiet-korea-bundle">Get both volumes · $12</a>
+      <p class="sub"><a href="https://dalpaper.gumroad.com/l/quiet-korea-free">Or take the free 4K wallpaper sample →</a></p>
     </div>
   </div>
 
@@ -406,7 +575,7 @@
           <div style="margin-top:6px">Korean minimalism for the modern wall</div>
         </div>
         <div>
-          <a href="#pieces">The six</a> · <a href="#print">Printing</a> · <a href="#faq">FAQ</a>
+          <a href="#shop">Shop</a> · <a href="#vol02">Vol.02</a> · <a href="#bundle">Bundle</a> · <a href="#print">Printing</a> · <a href="#faq">FAQ</a>
         </div>
       </div>
       <p class="fineprint">
@@ -423,17 +592,36 @@
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "Quiet Korea — Korean Minimalist Wall Art, Set of 6",
-  "description": "Six Korean minimalist art prints — moon jar, hanok eaves, mountain mist, najeon geometry, baekja plum, pine and moon — as printable PDFs (A3, A4, US Letter), high-resolution JPGs and 4K desktop and phone wallpapers.",
+  "name": "Quiet Korea — Korean Minimalist Wall Art, Vol.01 & Vol.02",
+  "description": "Twelve Korean minimalist art prints in two volumes — studies of Korean form (moon jar, hanok eaves, mountain mist, najeon geometry, baekja plum, pine and moon) and the Korean year (blossom, bamboo, maple, snow, rain, moon) — as printable PDFs (A3, A4, US Letter), high-resolution JPGs and 4K desktop and phone wallpapers.",
   "brand": { "@type": "Brand", "name": "DAL & PAPER" },
   "image": "https://winoart.github.io/dal-and-paper/assets/grid.jpg",
-  "offers": {
-    "@type": "Offer",
-    "price": "5.00",
-    "priceCurrency": "USD",
-    "availability": "https://schema.org/InStock",
-    "url": "https://dalpaper.gumroad.com/l/quiet-korea"
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Quiet Korea Vol.01 — Set of 06",
+      "price": "5.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://dalpaper.gumroad.com/l/quiet-korea"
+    },
+    {
+      "@type": "Offer",
+      "name": "Quiet Korea Vol.02 — Four Seasons of Korea",
+      "price": "7.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://dalpaper.gumroad.com/l/quiet-korea-vol02"
+    },
+    {
+      "@type": "Offer",
+      "name": "Quiet Korea — Vol.01 + Vol.02 Bundle",
+      "price": "12.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://dalpaper.gumroad.com/l/quiet-korea-bundle"
+    }
+  ]
 }
 </script>
 
